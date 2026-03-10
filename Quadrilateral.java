@@ -35,7 +35,7 @@ public class Quadrilateral {    // Superclass
 
     // Create a toString method which returns a String with the four coordinates pairs in a printable form as shown in the sample output.
     public String toString() {
-        return "Coordinates of quadrilateral are " + returnCoordsAsString();
+        return String.format("Coordinates of quadrilateral are%s%n" , returnCoordsAsString());
     }
 
 }
@@ -125,8 +125,8 @@ class Trapezoid extends Quadrilateral { //a subclass of Quadrilateral
     // Create a toString method which returns a String with the four coordinates pairs
     // as well as the height and area of the trapezoid in a printable form as shown in the sample output.
         public String toString() {
-            return String.format("Coordinates of Trapezoid are: %s%n " +
-                            "Height: %.2f    Area: %.2f",
+            return String.format("Coordinates of Trapezoid are: %s%n" +
+                            "Height: %.2f    Area: %.2f%n",
                             returnCoordsAsString(), getHeight(), getArea());
         }
 }
@@ -153,7 +153,7 @@ class  Parallelogram extends Trapezoid {    //a subclass of Trapezoid
     //as well as the width, height and area of the parallelogram in a printable form as shown in the sample output.
     public String toString() {
         return String.format("Coordinates of parallelogram are %s%n" +
-                "Width: %.2f    Height: %.2f    Area: %.2f    ",
+                "Width: %.2f    Height: %.2f    Area: %.2f%n",
                 returnCoordsAsString(), getWidth(), getHeight(), getArea());
     }
 }
@@ -171,7 +171,7 @@ class Rectangle extends Parallelogram {    //a subclass of Parallelogram (15)
     // as well as the width, height and area of the rectangle in a printable form as shown in the sample output.
    public String toString(){
         return String.format("Coordinates of Rectangle are %s%n" +
-                        "Width: %.2f    Height: %.2f    Area: %.2f    ",
+                        "Width: %.2f    Height: %.2f    Area: %.2f%n",
                 returnCoordsAsString(), getWidth(), getHeight(), getArea());
     }
 }
@@ -186,7 +186,7 @@ class Square extends Rectangle {    // a subclass of Rectangle (15)
     // as well as the width, height and area of the square in a printable form as shown in the sample output.
     public String toString(){
         return String.format("Coordinates of Square are %s%n" +
-                        "Sides: %.2f    Area: %.2f    ",
+                        "Sides: %.2f    Area: %.2f%n",
                 returnCoordsAsString(),getWidth(), getArea());
     }
 }
